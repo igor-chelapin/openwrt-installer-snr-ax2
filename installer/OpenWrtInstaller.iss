@@ -1,10 +1,10 @@
 ﻿; Установщик Windows (Inno Setup 6): один Setup.exe — программа с встроенными прошивками,
 ; ярлыки в «Пуске» и на рабочем столе, удаление через «Приложения» Windows.
 ; Сборка: scripts\build_windows.bat (сам найдёт Inno Setup) или вручную:
-;   ISCC /DAppVersion=1.4.0 /DExeDir=..\dist installer\OpenWrtInstaller.iss
+;   ISCC /DAppVersion=1.5.0 /DExeDir=..\dist installer\OpenWrtInstaller.iss
 
 #ifndef AppVersion
-  #define AppVersion "1.4.0"
+  #define AppVersion "1.5.0"
 #endif
 #ifndef ExeDir
   #define ExeDir "..\dist"
